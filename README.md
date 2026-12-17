@@ -49,4 +49,5 @@ B.Tech – Electronics and Communication Engineering
 SRM University AP
 
 ## Project Status
-Initial circuit design and functional simulation completed. Hardware validation and detailed performance evaluation remain future work.
+
+Successfully completed the circuit design and functional simulation of the Binary FSK communication system using LTspice, demonstrating digital signal transmission and recovery.
