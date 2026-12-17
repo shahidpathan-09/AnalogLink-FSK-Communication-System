@@ -1,2 +1,52 @@
-# Smart-Link-FSK-Communication-System
-Design and simulation of a binary FSK communication system using LTspice, featuring RLC filtering, envelope detection and digital data recovery.
+# AnalogLink – Binary FSK Transceiver
+
+## Project Overview
+AnalogLink is a circuit-level design and simulation of a Binary Frequency Shift Keying (BFSK) communication system using LTspice. The project demonstrates digital data transmission through frequency modulation and subsequent signal recovery using analog signal-processing techniques.
+
+## Key Features
+- Binary FSK modulation
+- Dual-frequency carrier generation
+- Frequency-selective RLC filtering
+- Diode-based envelope detection
+- Comparator-based digital signal recovery
+- Transient waveform analysis
+
+## System Architecture
+Digital Input → FSK Modulator → RLC Filter → Envelope Detector → Comparator → Recovered Digital Output
+
+## Technical Specifications
+
+| Parameter | Specification |
+|---|---|
+| Modulation | Binary FSK |
+| Carrier frequencies | 1 kHz and 2 kHz |
+| Digital logic levels | 0 V and 5 V |
+| Simulation tool | LTspice |
+| Analysis | Transient simulation |
+
+## Simulation Results
+The simulation demonstrates the recovery of transmitted digital information, with an observable propagation delay introduced by the receiver circuitry.
+
+## Skills Demonstrated
+- Analog circuit design
+- Digital communication systems
+- Signal processing
+- Circuit simulation
+- Frequency-selective filtering
+- Waveform analysis
+
+## Future Enhancements
+- Receiver delay optimization
+- Noise immunity analysis
+- Bit error rate evaluation
+- Hardware implementation and validation
+
+## Author
+Shahid Khan Pathan
+
+B.Tech – Electronics and Communication Engineering
+
+SRM University AP
+
+## Project Status
+Initial circuit design and functional simulation completed. Hardware validation and detailed performance evaluation remain future work.
