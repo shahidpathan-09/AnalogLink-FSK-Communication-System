@@ -24,6 +24,19 @@ Digital Input → FSK Modulator → RLC Filter → Envelope Detector → Compara
 | Simulation tool | LTspice |
 | Analysis | Transient simulation |
 
+### Circuit Schematic
+
+![Circuit Schematic](Circuit_Schematic.png)
+
+### Input and Recovered Output
+
+![Simulation Waveforms](Input_vs_Recovered_Output.png)
+
+### Complete Circuit Simulation
+
+![Complete Simulation](Complete_Simulation.png)
+
+
 ## Simulation Results
 The simulation demonstrates the recovery of transmitted digital information, with an observable propagation delay introduced by the receiver circuitry.
 
